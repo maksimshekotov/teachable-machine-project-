@@ -1,0 +1,5 @@
+0 m60
+1 dog
+2 v1
+3 mossberg 500
+4 spy
